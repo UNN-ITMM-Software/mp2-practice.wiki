@@ -2,6 +2,7 @@
    ```
    git clone https://github.com/valentina-kustikova/mp2-practice
    ```
+   **Замечание**: вместо `valentina-kustikova` укажите свой аккаунт на GitHub, в пространство которого вы сделали Fork.
 1. Переход в директорию репозитория:
    ```
    cd mp2-practice/
@@ -18,6 +19,7 @@
    ```
    git checkout -b readme-fix
    ```
+   **Замечание**: вместо `readme-fix` укажите свое название ветки.
 1. Получение перечня локальных веток:
    ```
    git branch
@@ -35,6 +37,7 @@
    git config --local user.name valentina-kustikova
    git config --local user.email valentina.kustikova@gmail.com
    ```
+   **Замечание**: вместо `valentina-kustikova` укажите свой аккаунт на GitHub, вместо `valentina.kustikova@gmail.com` - свой email, который вы использовали для создания аккаунта на GitHub.
 1. Добавление нового файла или файла с изменения на коммит:
    ```
    git add README.md
@@ -47,6 +50,7 @@
    ```
    git push origin readme-fix
    ```
+   **Замечание**: вместо `readme-fix` укажите название своей ветки.
 1. Переход в ветку master локального репозитория, загрузка изменений из всех удаленных репозиториев и слияние изменений из ветки `master` upstream-репозитория в ветку `master` локальной копии origin-репозитория:
    ```
    git checkout master
@@ -65,6 +69,7 @@
    mkdir sample
    mkdir build
    ```
+   **Замечание**: вместо `KustikovaVD` укажите свою фамилию и инициалы.
 
 
 Перечень файлов решения Visual Studio, которые должны быть выложены в репозиторий:
